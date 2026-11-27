@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abderrahmanebouhasni1-droid.github.io/HasibTools/sitemap.xml
